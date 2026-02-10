@@ -1,0 +1,19 @@
+```text
+# Data - Huge satellite files
+data/
+*.tif
+*.jpg
+
+# Python
+__pycache__/
+*.pyc
+
+# Weights
+*.pth
+
+# IDE
+.vscode/
+
+isro_multispectral_resnet50.pth
+data/
+__pycache__/
